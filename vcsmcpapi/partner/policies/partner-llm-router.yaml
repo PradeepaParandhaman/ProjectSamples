@@ -1,0 +1,238 @@
+kind: LLMRouter
+apiVersion: api.ibm.com/v1
+metadata:
+  name: partner-llm-router
+  namespace: vcsmcpapi
+  version: 1.0.0
+  domain: partner
+spec:
+  models:
+    - name: gpt-5-nano-2025-08-07
+      targets:
+        - target: test-openai.deploy.gpt-5-nano-2025-08-07
+    - name: gpt-audio-mini
+      targets:
+        - target: test-openai.deploy.gpt-audio-mini
+    - name: gpt-5.2
+      targets:
+        - target: test-openai.deploy.gpt-5.2
+    - name: gpt-4.1-mini-2025-04-14
+      targets:
+        - target: test-openai.deploy.gpt-4.1-mini-2025-04-14
+    - name: gpt-4.1-2025-04-14
+      targets:
+        - target: test-openai.deploy.gpt-4.1-2025-04-14
+    - name: gpt-4o-mini-2024-07-18
+      targets:
+        - target: test-openai.deploy.gpt-4o-mini-2024-07-18
+    - name: gpt-5.4-nano-2026-03-17
+      targets:
+        - target: test-openai.deploy.gpt-5.4-nano-2026-03-17
+    - name: gpt-6.1-sol
+      targets:
+        - target: test-openai.deploy.gpt-6.1-sol
+    - name: gpt-6.2-sol-healthcare
+      targets:
+        - target: test-openai.deploy.gpt-6.2-sol-healthcare
+    - name: o3-2025-04-16
+      targets:
+        - target: test-openai.deploy.o3-2025-04-16
+    - name: gpt-5.2-2025-12-11
+      targets:
+        - target: test-openai.deploy.gpt-5.2-2025-12-11
+    - name: gpt-4.1-mini
+      targets:
+        - target: test-openai.deploy.gpt-4.1-mini
+    - name: gpt-4o-mini
+      targets:
+        - target: test-openai.deploy.gpt-4o-mini
+    - name: gpt-6-luna
+      targets:
+        - target: test-openai.deploy.gpt-6-luna
+    - name: gpt-6-astra-healthcare
+      targets:
+        - target: test-openai.deploy.gpt-6-astra-healthcare
+    - name: gpt-4o-2024-11-20
+      targets:
+        - target: test-openai.deploy.gpt-4o-2024-11-20
+    - name: omni-moderation-latest
+      targets:
+        - target: test-openai.deploy.omni-moderation-latest
+    - name: gpt-realtime
+      targets:
+        - target: test-openai.deploy.gpt-realtime
+    - name: gpt-realtime-1.5
+      targets:
+        - target: test-openai.deploy.gpt-realtime-1.5
+    - name: gpt-realtime-2
+      targets:
+        - target: test-openai.deploy.gpt-realtime-2
+    - name: gpt-5-search-api
+      targets:
+        - target: test-openai.deploy.gpt-5-search-api
+    - name: gpt-5.5-2026-04-23
+      targets:
+        - target: test-openai.deploy.gpt-5.5-2026-04-23
+    - name: gpt-5.1
+      targets:
+        - target: test-openai.deploy.gpt-5.1
+    - name: gpt-5.4-mini
+      targets:
+        - target: test-openai.deploy.gpt-5.4-mini
+    - name: gpt-5-pro
+      targets:
+        - target: test-openai.deploy.gpt-5-pro
+    - name: gpt-5.2-pro
+      targets:
+        - target: test-openai.deploy.gpt-5.2-pro
+    - name: gpt-live-1
+      targets:
+        - target: test-openai.deploy.gpt-live-1
+    - name: gpt-5.4-mini-2026-03-17
+      targets:
+        - target: test-openai.deploy.gpt-5.4-mini-2026-03-17
+    - name: gpt-5.4-pro
+      targets:
+        - target: test-openai.deploy.gpt-5.4-pro
+    - name: gpt-realtime-mini-2025-12-15
+      targets:
+        - target: test-openai.deploy.gpt-realtime-mini-2025-12-15
+    - name: text-embedding-ada-002
+      targets:
+        - target: test-openai.deploy.text-embedding-ada-002
+    - name: gpt-4o-2024-08-06
+      targets:
+        - target: test-openai.deploy.gpt-4o-2024-08-06
+    - name: o3
+      targets:
+        - target: test-openai.deploy.o3
+    - name: gpt-realtime-2.1
+      targets:
+        - target: test-openai.deploy.gpt-realtime-2.1
+    - name: gpt-4.1
+      targets:
+        - target: test-openai.deploy.gpt-4.1
+    - name: gpt-5.5
+      targets:
+        - target: test-openai.deploy.gpt-5.5
+    - name: text-embedding-3-large
+      targets:
+        - target: test-openai.deploy.text-embedding-3-large
+    - name: gpt-6-sol
+      targets:
+        - target: test-openai.deploy.gpt-6-sol
+    - name: gpt-live-1.1
+      targets:
+        - target: test-openai.deploy.gpt-live-1.1
+    - name: gpt-realtime-2.1-mini
+      targets:
+        - target: test-openai.deploy.gpt-realtime-2.1-mini
+    - name: gpt-5-mini
+      targets:
+        - target: test-openai.deploy.gpt-5-mini
+    - name: omni-moderation-2024-09-26
+      targets:
+        - target: test-openai.deploy.omni-moderation-2024-09-26
+    - name: gpt-5-mini-2025-08-07
+      targets:
+        - target: test-openai.deploy.gpt-5-mini-2025-08-07
+    - name: gpt-realtime-2025-08-28
+      targets:
+        - target: test-openai.deploy.gpt-realtime-2025-08-28
+    - name: gpt-5.4-2026-03-05
+      targets:
+        - target: test-openai.deploy.gpt-5.4-2026-03-05
+    - name: gpt-5-nano
+      targets:
+        - target: test-openai.deploy.gpt-5-nano
+    - name: gpt-5.6-luna
+      targets:
+        - target: test-openai.deploy.gpt-5.6-luna
+    - name: gpt-5-2025-08-07
+      targets:
+        - target: test-openai.deploy.gpt-5-2025-08-07
+    - name: gpt-5.5-pro
+      targets:
+        - target: test-openai.deploy.gpt-5.5-pro
+    - name: gpt-5-pro-2025-10-06
+      targets:
+        - target: test-openai.deploy.gpt-5-pro-2025-10-06
+    - name: chat-latest
+      targets:
+        - target: test-openai.deploy.chat-latest
+    - name: gpt-5.2-pro-2025-12-11
+      targets:
+        - target: test-openai.deploy.gpt-5.2-pro-2025-12-11
+    - name: gpt-audio-2025-08-28
+      targets:
+        - target: test-openai.deploy.gpt-audio-2025-08-28
+    - name: gpt-5.4-pro-2026-03-05
+      targets:
+        - target: test-openai.deploy.gpt-5.4-pro-2026-03-05
+    - name: gpt-realtime-translate
+      targets:
+        - target: test-openai.deploy.gpt-realtime-translate
+    - name: gpt-5.6-sol
+      targets:
+        - target: test-openai.deploy.gpt-5.6-sol
+    - name: gpt-5.5-pro-2026-04-23
+      targets:
+        - target: test-openai.deploy.gpt-5.5-pro-2026-04-23
+    - name: gpt-6.2-astra
+      targets:
+        - target: test-openai.deploy.gpt-6.2-astra
+    - name: gpt-6.2-astra-healthcare
+      targets:
+        - target: test-openai.deploy.gpt-6.2-astra-healthcare
+    - name: gpt-4o
+      targets:
+        - target: test-openai.deploy.gpt-4o
+    - name: gpt-audio
+      targets:
+        - target: test-openai.deploy.gpt-audio
+    - name: gpt-5.4-nano
+      targets:
+        - target: test-openai.deploy.gpt-5.4-nano
+    - name: gpt-5.3-codex
+      targets:
+        - target: test-openai.deploy.gpt-5.3-codex
+    - name: gpt-5
+      targets:
+        - target: test-openai.deploy.gpt-5
+    - name: gpt-audio-mini-2025-12-15
+      targets:
+        - target: test-openai.deploy.gpt-audio-mini-2025-12-15
+    - name: gpt-5-search-api-2025-10-14
+      targets:
+        - target: test-openai.deploy.gpt-5-search-api-2025-10-14
+    - name: gpt-realtime-mini
+      targets:
+        - target: test-openai.deploy.gpt-realtime-mini
+    - name: gpt-5.4
+      targets:
+        - target: test-openai.deploy.gpt-5.4
+    - name: gpt-5.1-2025-11-13
+      targets:
+        - target: test-openai.deploy.gpt-5.1-2025-11-13
+    - name: gpt-5.6-terra
+      targets:
+        - target: test-openai.deploy.gpt-5.6-terra
+    - name: text-embedding-3-small
+      targets:
+        - target: test-openai.deploy.text-embedding-3-small
+    - name: gpt-audio-1.5
+      targets:
+        - target: test-openai.deploy.gpt-audio-1.5
+    - name: gpt-6-astra
+      targets:
+        - target: test-openai.deploy.gpt-6-astra
+    - name: gpt-6.1-terra
+      targets:
+        - target: test-openai.deploy.gpt-6.1-terra
+    - name: gpt-6.1-sol-healthcare
+      targets:
+        - target: test-openai.deploy.gpt-6.1-sol-healthcare
+    - name: gpt-6.2-sol
+      targets:
+        - target: test-openai.deploy.gpt-6.2-sol
+  strategy: simpleShuffle

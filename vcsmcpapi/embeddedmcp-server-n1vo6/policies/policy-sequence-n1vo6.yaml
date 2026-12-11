@@ -1,0 +1,17 @@
+kind: FreeFlowPolicySequence
+apiVersion: api.ibm.com/v1
+metadata:
+  name: policy-sequence-n1vo6
+  namespace: vcsmcpapi
+  version: 1.0.0
+  tags: []
+  domain: mcp
+  labels:
+    gatewayTypes:
+      - nano
+    partner: true
+spec:
+  main:
+    - $ref: vcsmcpapi:mcp-invoke-n1vo6:1.0.0
+  monitoring:
+    $ref: vcsmcpapi:telemetry-n1vo6:1.0.0

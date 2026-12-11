@@ -1,0 +1,472 @@
+kind: LLMProviderDeployments
+apiVersion: api.ibm.com/v1
+metadata:
+  name: partner-llm-provider-deployments
+  namespace: vcsmcpapi
+  version: 1.0.0
+  domain: partner
+spec:
+  name: test-openai
+  provider: default:test-openai:1.0.0
+  credential:
+    byok:
+      header: auth
+  deployments:
+    - name: deploy
+      models:
+        - providerModel: gpt-5-nano-2025-08-07
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.05
+            outputPerMillion: 0.4
+        - providerModel: gpt-audio-mini
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.6
+            outputPerMillion: 2.4
+        - providerModel: gpt-5.2
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 1.75
+            outputPerMillion: 14
+        - providerModel: gpt-4.1-mini-2025-04-14
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.4
+            outputPerMillion: 1.6
+        - providerModel: gpt-4.1-2025-04-14
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2
+            outputPerMillion: 8
+        - providerModel: gpt-4o-mini-2024-07-18
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.15
+            outputPerMillion: 0.6
+        - providerModel: gpt-5.4-nano-2026-03-17
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.2
+            outputPerMillion: 1.25
+        - providerModel: gpt-6.1-sol
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2
+            outputPerMillion: 10
+        - providerModel: gpt-6.2-sol-healthcare
+          capabilities:
+            - response
+          pricing:
+            inputPerMillion: 2
+            outputPerMillion: 10
+        - providerModel: o3-2025-04-16
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2
+            outputPerMillion: 8
+        - providerModel: gpt-5.2-2025-12-11
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 1.75
+            outputPerMillion: 14
+        - providerModel: gpt-4.1-mini
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.4
+            outputPerMillion: 1.6
+        - providerModel: gpt-4o-mini
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.15
+            outputPerMillion: 0.6
+        - providerModel: gpt-6-luna
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.1
+            outputPerMillion: 0.5
+        - providerModel: gpt-6-astra-healthcare
+          capabilities:
+            - response
+          pricing:
+            inputPerMillion: 10
+            outputPerMillion: 50
+        - providerModel: gpt-4o-2024-11-20
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2.5
+            outputPerMillion: 10
+        - providerModel: omni-moderation-latest
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0
+            outputPerMillion: 0
+        - providerModel: gpt-realtime
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 4
+            outputPerMillion: 16
+        - providerModel: gpt-realtime-1.5
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 4
+            outputPerMillion: 16
+        - providerModel: gpt-realtime-2
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 4
+            outputPerMillion: 24
+        - providerModel: gpt-5-search-api
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 1.25
+            outputPerMillion: 10
+        - providerModel: gpt-5.5-2026-04-23
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 5
+            outputPerMillion: 30
+        - providerModel: gpt-5.1
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 1.25
+            outputPerMillion: 10
+        - providerModel: gpt-5.4-mini
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.75
+            outputPerMillion: 4.5
+        - providerModel: gpt-5-pro
+          capabilities:
+            - response
+          pricing:
+            inputPerMillion: 15
+            outputPerMillion: 120
+        - providerModel: gpt-5.2-pro
+          capabilities:
+            - response
+          pricing:
+            inputPerMillion: 21
+            outputPerMillion: 168
+        - providerModel: gpt-live-1
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0
+            outputPerMillion: 0
+        - providerModel: gpt-5.4-mini-2026-03-17
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.75
+            outputPerMillion: 4.5
+        - providerModel: gpt-5.4-pro
+          capabilities:
+            - response
+          pricing:
+            inputPerMillion: 30
+            outputPerMillion: 180
+        - providerModel: gpt-realtime-mini-2025-12-15
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.6
+            outputPerMillion: 2.4
+        - providerModel: text-embedding-ada-002
+          capabilities:
+            - embedding
+          pricing:
+            inputPerMillion: 0.1
+            outputPerMillion: 0
+        - providerModel: gpt-4o-2024-08-06
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2.5
+            outputPerMillion: 10
+        - providerModel: o3
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2
+            outputPerMillion: 8
+        - providerModel: gpt-realtime-2.1
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 4
+            outputPerMillion: 24
+        - providerModel: gpt-4.1
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2
+            outputPerMillion: 8
+        - providerModel: gpt-5.5
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 5
+            outputPerMillion: 30
+        - providerModel: text-embedding-3-large
+          capabilities:
+            - embedding
+          pricing:
+            inputPerMillion: 0.13
+            outputPerMillion: 0
+        - providerModel: gpt-6-sol
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2
+            outputPerMillion: 10
+        - providerModel: gpt-live-1.1
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0
+            outputPerMillion: 0
+        - providerModel: gpt-realtime-2.1-mini
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.6
+            outputPerMillion: 2.4
+        - providerModel: gpt-5-mini
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.25
+            outputPerMillion: 2
+        - providerModel: omni-moderation-2024-09-26
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0
+            outputPerMillion: 0
+        - providerModel: gpt-5-mini-2025-08-07
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.25
+            outputPerMillion: 2
+        - providerModel: gpt-realtime-2025-08-28
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 4
+            outputPerMillion: 16
+        - providerModel: gpt-5.4-2026-03-05
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2.5
+            outputPerMillion: 15
+        - providerModel: gpt-5-nano
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.05
+            outputPerMillion: 0.4
+        - providerModel: gpt-5.6-luna
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.2
+            outputPerMillion: 1.2
+        - providerModel: gpt-5-2025-08-07
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 1.25
+            outputPerMillion: 10
+        - providerModel: gpt-5.5-pro
+          capabilities:
+            - response
+          pricing:
+            inputPerMillion: 30
+            outputPerMillion: 180
+        - providerModel: gpt-5-pro-2025-10-06
+          capabilities:
+            - response
+          pricing:
+            inputPerMillion: 15
+            outputPerMillion: 120
+        - providerModel: chat-latest
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 5
+            outputPerMillion: 30
+        - providerModel: gpt-5.2-pro-2025-12-11
+          capabilities:
+            - response
+          pricing:
+            inputPerMillion: 21
+            outputPerMillion: 168
+        - providerModel: gpt-audio-2025-08-28
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2.5
+            outputPerMillion: 10
+        - providerModel: gpt-5.4-pro-2026-03-05
+          capabilities:
+            - response
+          pricing:
+            inputPerMillion: 30
+            outputPerMillion: 180
+        - providerModel: gpt-realtime-translate
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0
+            outputPerMillion: 0
+        - providerModel: gpt-5.6-sol
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 5
+            outputPerMillion: 30
+        - providerModel: gpt-5.5-pro-2026-04-23
+          capabilities:
+            - response
+          pricing:
+            inputPerMillion: 30
+            outputPerMillion: 180
+        - providerModel: gpt-6.2-astra
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 8
+            outputPerMillion: 40
+        - providerModel: gpt-6.2-astra-healthcare
+          capabilities:
+            - response
+          pricing:
+            inputPerMillion: 8
+            outputPerMillion: 40
+        - providerModel: gpt-4o
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2.5
+            outputPerMillion: 10
+        - providerModel: gpt-audio
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2.5
+            outputPerMillion: 10
+        - providerModel: gpt-5.4-nano
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.2
+            outputPerMillion: 1.25
+        - providerModel: gpt-5.3-codex
+          capabilities:
+            - response
+          pricing:
+            inputPerMillion: 1.75
+            outputPerMillion: 14
+        - providerModel: gpt-5
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 1.25
+            outputPerMillion: 10
+        - providerModel: gpt-audio-mini-2025-12-15
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.6
+            outputPerMillion: 2.4
+        - providerModel: gpt-5-search-api-2025-10-14
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 1.25
+            outputPerMillion: 10
+        - providerModel: gpt-realtime-mini
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 0.6
+            outputPerMillion: 2.4
+        - providerModel: gpt-5.4
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2.5
+            outputPerMillion: 15
+        - providerModel: gpt-5.1-2025-11-13
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 1.25
+            outputPerMillion: 10
+        - providerModel: gpt-5.6-terra
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2
+            outputPerMillion: 12
+        - providerModel: text-embedding-3-small
+          capabilities:
+            - embedding
+          pricing:
+            inputPerMillion: 0.02
+            outputPerMillion: 0
+        - providerModel: gpt-audio-1.5
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2.5
+            outputPerMillion: 10
+        - providerModel: gpt-6-astra
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 10
+            outputPerMillion: 50
+        - providerModel: gpt-6.1-terra
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 1
+            outputPerMillion: 5
+        - providerModel: gpt-6.1-sol-healthcare
+          capabilities:
+            - response
+          pricing:
+            inputPerMillion: 2
+            outputPerMillion: 10
+        - providerModel: gpt-6.2-sol
+          capabilities:
+            - chat
+          pricing:
+            inputPerMillion: 2
+            outputPerMillion: 10

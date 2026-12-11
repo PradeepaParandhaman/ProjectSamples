@@ -1,0 +1,30 @@
+kind: Partner
+apiVersion: api.ibm.com/v1
+metadata:
+  name: partner
+  namespace: vcsmcpapi
+  version: 1.0.0
+  domain: partner
+  tags: []
+spec:
+  partnerId: partner-lx6nk
+  title: partner
+  basePath: /test
+  operations:
+    - createChatCompletion
+    - createResponse
+    - createEmbedding
+    - listModels
+    - retrieveModel
+  policy-sequence:
+    $ref: vcsmcpapi:partner-policy-sequence:1.0.0
+  llmProviderDeployments:
+    - $ref: vcsmcpapi:partner-llm-provider-deployments:1.0.0
+  mcpServer:
+    - $ref: vcsmcpapi:embeddedmcp-server-n1vo6:1.0.0
+  agents:
+    - $kind: Agent
+      enabled: true
+      spec:
+        title: agent
+        agentId: agent-lav3f

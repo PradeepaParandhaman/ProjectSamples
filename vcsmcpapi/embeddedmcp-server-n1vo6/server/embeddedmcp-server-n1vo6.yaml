@@ -1,0 +1,21 @@
+kind: MCPServer
+apiVersion: api.ibm.com/v1
+metadata:
+  name: embeddedmcp-server-n1vo6
+  namespace: vcsmcpapi
+  version: 1.0.0
+  tags: []
+  domain: mcp
+  labels:
+    origin: mcp-mcp
+    partner: true
+spec:
+  title: embeddedmcp
+  protocolVersion: V2025_11_25
+  plans:
+    - $ref: vcsmcpapi:plan-n1vo6:1.0.0
+  policy-sequence:
+    - $ref: vcsmcpapi:policy-sequence-n1vo6:1.0.0
+  capabilities:
+    tools:
+      - $ref: vcsmcpapi:embeddedmcp-tool-n1vo6:1.0.0

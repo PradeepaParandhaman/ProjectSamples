@@ -25,6 +25,36 @@
       "schemaVersion": 1
     },
     {
+      "id": "1fd00dcf-dbbe-4541-a5a1-c5e1d3d6c223:0",
+      "projectId": "Tug9Rctf",
+      "filePath": "vcsmcpapi/embeddedmcp-server-n1vo6/policies/telemetry-n1vo6.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796968806481,
+      "schemaVersion": 1,
+      "kind": "Telemetry",
+      "name": "telemetry-n1vo6",
+      "namespace": "vcsmcpapi",
+      "version": "1.0.0",
+      "domain": "mcp",
+      "contentHash": "41d346ead1692136"
+    },
+    {
+      "id": "2361c65d-7b31-4b08-b379-26cb9f4d5cc5:0",
+      "projectId": "Tug9Rctf",
+      "filePath": "vcsmcpapi/partner/policies/partner-llm-router.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796968631216,
+      "schemaVersion": 1,
+      "kind": "LLMRouter",
+      "name": "partner-llm-router",
+      "namespace": "vcsmcpapi",
+      "version": "1.0.0",
+      "domain": "partner",
+      "contentHash": "5e2910b4ed089c7c"
+    },
+    {
       "id": "23f6c21c-211f-4899-8ecf-d3a3afc20a25:0",
       "projectId": "Tug9Rctf",
       "filePath": "vcsmcpapi/singapore-air-temperature-api-server-k9nfr/policies/telemetry-k9nfr.yaml",
@@ -69,6 +99,36 @@
       "contentHash": "5b1d0cb335020d0b"
     },
     {
+      "id": "2f1b39ca-293a-4f7b-9953-eac15084e30b:0",
+      "projectId": "Tug9Rctf",
+      "filePath": "vcsmcpapi/partner/partner/partner.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796968813723,
+      "schemaVersion": 1,
+      "kind": "Partner",
+      "name": "partner",
+      "namespace": "vcsmcpapi",
+      "version": "1.0.0",
+      "domain": "partner",
+      "contentHash": "cf3fb25efffe1daa"
+    },
+    {
+      "id": "446abd66-c84f-4a56-9ed1-9cc914c37831:0",
+      "projectId": "Tug9Rctf",
+      "filePath": "vcsmcpapi/partner/policies/partner-policy-sequence.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796968633019,
+      "schemaVersion": 1,
+      "kind": "FreeFlowPolicySequence",
+      "name": "partner-policy-sequence",
+      "namespace": "vcsmcpapi",
+      "version": "1.0.0",
+      "domain": "partner",
+      "contentHash": "ad315b098661ea64"
+    },
+    {
       "id": "4e8031f8-409f-4226-bcf9-d130f4b29599:0",
       "projectId": "Tug9Rctf",
       "filePath": "vcsmcpapi/singapore-air-temperature-api-server-k9nfr/server/singapore-air-temperature-api-tool-k9nfr.yaml",
@@ -82,6 +142,51 @@
       "version": "1.0",
       "domain": "mcp",
       "contentHash": "6d5fa78a50fe4ee1"
+    },
+    {
+      "id": "50148058-2f96-4e99-a23c-e48924846e4e:0",
+      "projectId": "Tug9Rctf",
+      "filePath": "vcsmcpapi/embeddedmcp-server-n1vo6/policies/mcp-invoke-n1vo6.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796968805409,
+      "schemaVersion": 1,
+      "kind": "MCPInvoke",
+      "name": "mcp-invoke-n1vo6",
+      "namespace": "vcsmcpapi",
+      "version": "1.0.0",
+      "domain": "mcp",
+      "contentHash": "45b50a6ed287dd34"
+    },
+    {
+      "id": "8197d659-9758-44b7-a947-b3ef3b1a4f1f:0",
+      "projectId": "Tug9Rctf",
+      "filePath": "vcsmcpapi/embeddedmcp-server-n1vo6/server/embeddedmcp-tool-n1vo6.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796968810842,
+      "schemaVersion": 1,
+      "kind": "MCPTools",
+      "name": "embeddedmcp-tool-n1vo6",
+      "namespace": "vcsmcpapi",
+      "version": "1.0.0",
+      "domain": "mcp",
+      "contentHash": "de6a0790ba089106"
+    },
+    {
+      "id": "86651126-ce21-4076-b55b-7cd83e6fd70d:0",
+      "projectId": "Tug9Rctf",
+      "filePath": "vcsmcpapi/partner/policies/partner-telemetry.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796968632114,
+      "schemaVersion": 1,
+      "kind": "Telemetry",
+      "name": "partner-telemetry",
+      "namespace": "vcsmcpapi",
+      "version": "1.0.0",
+      "domain": "partner",
+      "contentHash": "f361a9e0413ce4f4"
     },
     {
       "id": "8a139e4c-2a3b-44fe-94c2-c3bacc5fa544:0",
@@ -99,6 +204,51 @@
       "contentHash": "2f00c10013448a99"
     },
     {
+      "id": "998febfe-0726-45b0-9697-e12efa294f1f:0",
+      "projectId": "Tug9Rctf",
+      "filePath": "vcsmcpapi/embeddedmcp-server-n1vo6/server/quota-n1vo6.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796968809900,
+      "schemaVersion": 1,
+      "kind": "Quota",
+      "name": "quota-n1vo6",
+      "namespace": "vcsmcpapi",
+      "version": "1.0.0",
+      "domain": "mcp",
+      "contentHash": "a59e3ab71a4ea829"
+    },
+    {
+      "id": "a3cc2741-16b6-47bb-95ba-78c78a9b44b7:0",
+      "projectId": "Tug9Rctf",
+      "filePath": "vcsmcpapi/embeddedmcp-server-n1vo6/server/plan-n1vo6.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796968808911,
+      "schemaVersion": 1,
+      "kind": "Plan",
+      "name": "plan-n1vo6",
+      "namespace": "vcsmcpapi",
+      "version": "1.0.0",
+      "domain": "mcp",
+      "contentHash": "c7df12f0a7e61a68"
+    },
+    {
+      "id": "abf850dc-a706-4499-b1d0-5a46e7f9d292:0",
+      "projectId": "Tug9Rctf",
+      "filePath": "vcsmcpapi/embeddedmcp-server-n1vo6/server/embeddedmcp-server-n1vo6.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796968811971,
+      "schemaVersion": 1,
+      "kind": "MCPServer",
+      "name": "embeddedmcp-server-n1vo6",
+      "namespace": "vcsmcpapi",
+      "version": "1.0.0",
+      "domain": "mcp",
+      "contentHash": "60f439f2f7732740"
+    },
+    {
       "id": "d8c85589-821f-4780-9059-ff89f6f958ed:0",
       "projectId": "Tug9Rctf",
       "filePath": "vcsmcpapi/singapore-air-temperature-api-server-k9nfr/policies/RateLimit-jm90G.yml",
@@ -111,6 +261,45 @@
       "namespace": "vcsmcpapi",
       "version": "1.0",
       "contentHash": "6dad0eaeaedf7a11"
+    },
+    {
+      "id": "dc71aeca-e3f8-436f-ae75-0c9a3e7abebd:0",
+      "projectId": "Tug9Rctf",
+      "filePath": "vcsmcpapi/.project-index",
+      "docIndex": 0,
+      "assetType": "support",
+      "lastIndexed": 1796969023329,
+      "schemaVersion": 1
+    },
+    {
+      "id": "ed4e66e2-9381-4af0-aabb-61130edef9f8:0",
+      "projectId": "Tug9Rctf",
+      "filePath": "vcsmcpapi/partner/partner/partner-llm-provider-deployments.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796968629680,
+      "schemaVersion": 1,
+      "kind": "LLMProviderDeployments",
+      "name": "partner-llm-provider-deployments",
+      "namespace": "vcsmcpapi",
+      "version": "1.0.0",
+      "domain": "partner",
+      "contentHash": "5373773c8d9de330"
+    },
+    {
+      "id": "f1853f34-ab9d-410e-8981-27a9b8d561a6:0",
+      "projectId": "Tug9Rctf",
+      "filePath": "vcsmcpapi/embeddedmcp-server-n1vo6/policies/policy-sequence-n1vo6.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796968807582,
+      "schemaVersion": 1,
+      "kind": "FreeFlowPolicySequence",
+      "name": "policy-sequence-n1vo6",
+      "namespace": "vcsmcpapi",
+      "version": "1.0.0",
+      "domain": "mcp",
+      "contentHash": "4061269d63b2dd18"
     },
     {
       "id": "ff362b13-b5ea-404d-a17b-c4c417f354aa:0",
@@ -154,6 +343,18 @@
       "lastValidated": 1796967853787
     },
     {
+      "id": "21d54ddd-a325-4e72-ae7f-b4dc9c535e94",
+      "projectId": "Tug9Rctf",
+      "sourceNodeId": "a3cc2741-16b6-47bb-95ba-78c78a9b44b7:0",
+      "targetNodeId": "998febfe-0726-45b0-9697-e12efa294f1f:0",
+      "targetRefType": "same-project",
+      "targetRefString": "vcsmcpapi:quota-n1vo6:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796968808912,
+      "lastValidated": 1796968809961
+    },
+    {
       "id": "2d6752da-b59e-48c1-a8ef-63487de34a70",
       "projectId": "Tug9Rctf",
       "sourceNodeId": "ff362b13-b5ea-404d-a17b-c4c417f354aa:0",
@@ -176,6 +377,42 @@
       "isValid": true,
       "createdAt": 1796967894668,
       "lastValidated": 1796967904704
+    },
+    {
+      "id": "39a78747-7618-40d8-9275-9b745c5dcb2e",
+      "projectId": "Tug9Rctf",
+      "sourceNodeId": "f1853f34-ab9d-410e-8981-27a9b8d561a6:0",
+      "targetNodeId": "50148058-2f96-4e99-a23c-e48924846e4e:0",
+      "targetRefType": "same-project",
+      "targetRefString": "vcsmcpapi:mcp-invoke-n1vo6:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796968807584,
+      "lastValidated": 1796968807584
+    },
+    {
+      "id": "3a1af10f-a77a-4b61-8b47-9abb79b9bf91",
+      "projectId": "Tug9Rctf",
+      "sourceNodeId": "abf850dc-a706-4499-b1d0-5a46e7f9d292:0",
+      "targetNodeId": "a3cc2741-16b6-47bb-95ba-78c78a9b44b7:0",
+      "targetRefType": "same-project",
+      "targetRefString": "vcsmcpapi:plan-n1vo6:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796968812002,
+      "lastValidated": 1796968812002
+    },
+    {
+      "id": "4a191f7d-e728-4d90-a190-7211e22b5bca",
+      "projectId": "Tug9Rctf",
+      "sourceNodeId": "2f1b39ca-293a-4f7b-9953-eac15084e30b:0",
+      "targetNodeId": "ed4e66e2-9381-4af0-aabb-61130edef9f8:0",
+      "targetRefType": "same-project",
+      "targetRefString": "vcsmcpapi:partner-llm-provider-deployments:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796968634051,
+      "lastValidated": 1796968634051
     },
     {
       "id": "5334f67b-0028-4e6f-837d-7d15642b7cc9",
@@ -202,6 +439,30 @@
       "lastValidated": 1796967895773
     },
     {
+      "id": "73655c35-4191-4ffc-a78e-d06d18c95d17",
+      "projectId": "Tug9Rctf",
+      "sourceNodeId": "abf850dc-a706-4499-b1d0-5a46e7f9d292:0",
+      "targetNodeId": "8197d659-9758-44b7-a947-b3ef3b1a4f1f:0",
+      "targetRefType": "same-project",
+      "targetRefString": "vcsmcpapi:embeddedmcp-tool-n1vo6:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796968812002,
+      "lastValidated": 1796968812002
+    },
+    {
+      "id": "88c23ce9-c27d-45e0-a5ef-b16aacc4610d",
+      "projectId": "Tug9Rctf",
+      "sourceNodeId": "f1853f34-ab9d-410e-8981-27a9b8d561a6:0",
+      "targetNodeId": "1fd00dcf-dbbe-4541-a5a1-c5e1d3d6c223:0",
+      "targetRefType": "same-project",
+      "targetRefString": "vcsmcpapi:telemetry-n1vo6:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796968807584,
+      "lastValidated": 1796968807584
+    },
+    {
       "id": "8ddcd55d-4c52-4c28-a11e-004db3976ff0",
       "projectId": "Tug9Rctf",
       "sourceNodeId": "2a510a6b-5fea-4bd6-aee7-74d374ada456:0",
@@ -214,6 +475,30 @@
       "lastValidated": 1796967853787
     },
     {
+      "id": "92536fb3-29bb-4813-8dee-3f48f45b7acc",
+      "projectId": "Tug9Rctf",
+      "sourceNodeId": "2f1b39ca-293a-4f7b-9953-eac15084e30b:0",
+      "targetNodeId": "abf850dc-a706-4499-b1d0-5a46e7f9d292:0",
+      "targetRefType": "same-project",
+      "targetRefString": "vcsmcpapi:embeddedmcp-server-n1vo6:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796968813724,
+      "lastValidated": 1796968813724
+    },
+    {
+      "id": "a7ca43a6-6a67-4553-ac6f-a24bc7bec25c",
+      "projectId": "Tug9Rctf",
+      "sourceNodeId": "446abd66-c84f-4a56-9ed1-9cc914c37831:0",
+      "targetNodeId": "2361c65d-7b31-4b08-b379-26cb9f4d5cc5:0",
+      "targetRefType": "same-project",
+      "targetRefString": "vcsmcpapi:partner-llm-router:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796968633057,
+      "lastValidated": 1796968633057
+    },
+    {
       "id": "be3451f8-65b1-4bd5-9f92-cdf1e4a1c5ad",
       "projectId": "Tug9Rctf",
       "sourceNodeId": "0d60e71a-c05c-4026-b578-24281f38ae32:0",
@@ -224,6 +509,42 @@
       "isValid": true,
       "createdAt": 1796967855463,
       "lastValidated": 1796967924533
+    },
+    {
+      "id": "bf8a55ef-f006-4be1-8394-a2da08efba67",
+      "projectId": "Tug9Rctf",
+      "sourceNodeId": "abf850dc-a706-4499-b1d0-5a46e7f9d292:0",
+      "targetNodeId": "f1853f34-ab9d-410e-8981-27a9b8d561a6:0",
+      "targetRefType": "same-project",
+      "targetRefString": "vcsmcpapi:policy-sequence-n1vo6:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796968812002,
+      "lastValidated": 1796968812002
+    },
+    {
+      "id": "d49c7c6c-c8f6-4f1c-a37b-08bdfbc29af8",
+      "projectId": "Tug9Rctf",
+      "sourceNodeId": "446abd66-c84f-4a56-9ed1-9cc914c37831:0",
+      "targetNodeId": "86651126-ce21-4076-b55b-7cd83e6fd70d:0",
+      "targetRefType": "same-project",
+      "targetRefString": "vcsmcpapi:partner-telemetry:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796968633057,
+      "lastValidated": 1796968633057
+    },
+    {
+      "id": "e3c01262-af23-4e1c-8083-373fb5e5180c",
+      "projectId": "Tug9Rctf",
+      "sourceNodeId": "2f1b39ca-293a-4f7b-9953-eac15084e30b:0",
+      "targetNodeId": "446abd66-c84f-4a56-9ed1-9cc914c37831:0",
+      "targetRefType": "same-project",
+      "targetRefString": "vcsmcpapi:partner-policy-sequence:1.0.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796968634051,
+      "lastValidated": 1796968634051
     }
   ]
 }

@@ -1,0 +1,16 @@
+kind: Plan
+apiVersion: api.ibm.com/v1
+metadata:
+  name: plan-n1vo6
+  namespace: vcsmcpapi
+  version: 1.0.0
+  tags: []
+  description: ""
+  domain: mcp
+  labels:
+    partner: true
+spec:
+  qos:
+    withQuota:
+      plan-n1vo6-limit:
+        - $ref: vcsmcpapi:quota-n1vo6:1.0.0
