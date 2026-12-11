@@ -1,0 +1,20 @@
+kind: MCPServer
+apiVersion: api.ibm.com/v1
+metadata:
+  name: singapore-air-temperature-api-server-k9nfr
+  namespace: vcsmcpapi
+  version: "1.0"
+  tags: []
+  domain: mcp
+  labels:
+    origin: mcp-rest
+spec:
+  title: Singapore Air Temperature API MCP Server
+  protocolVersion: V2025_11_25
+  plans:
+    - $ref: vcsmcpapi:vcsmcpapi-plan-k9nfr:1.0
+  policy-sequence:
+    - $ref: vcsmcpapi:vcsmcpapi-freeflowpolicysequence-k9nfr:1.0
+  capabilities:
+    tools:
+      - $ref: vcsmcpapi:singapore-air-temperature-api-tool-k9nfr:1.0

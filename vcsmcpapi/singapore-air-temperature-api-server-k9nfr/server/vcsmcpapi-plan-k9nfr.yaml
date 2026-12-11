@@ -1,0 +1,14 @@
+kind: Plan
+apiVersion: api.ibm.com/v1
+metadata:
+  name: vcsmcpapi-plan-k9nfr
+  namespace: vcsmcpapi
+  version: "1.0"
+  tags: []
+  description: ""
+  domain: mcp
+spec:
+  qos:
+    withQuota:
+      vcsmcpapi-plan-k9nfr-limit:
+        - $ref: vcsmcpapi:vcsmcpapi-quota-k9nfr:1.0

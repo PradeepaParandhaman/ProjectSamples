@@ -1,0 +1,18 @@
+kind: Quota
+apiVersion: api.ibm.com/v1
+metadata:
+  name: vcsmcpapi-quota-k9nfr
+  namespace: vcsmcpapi
+  version: '1.0'
+  tags: []
+spec:
+  maxRequest: 5
+  interval: 1m
+  extensions:
+    dp-nano-gateway:
+      apiVersion: api.ibm.com/v1
+      spec:
+        weightExpr: ''
+        exceedAction: return429
+        intervalOffset: 0
+        dynamicValue: ''

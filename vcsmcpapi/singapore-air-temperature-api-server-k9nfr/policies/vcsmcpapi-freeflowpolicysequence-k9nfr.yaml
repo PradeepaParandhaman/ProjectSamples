@@ -1,0 +1,17 @@
+kind: FreeFlowPolicySequence
+apiVersion: api.ibm.com/v1
+metadata:
+  name: vcsmcpapi-freeflowpolicysequence-k9nfr
+  namespace: vcsmcpapi
+  version: '1.0'
+  tags: []
+  labels:
+    gatewayTypes:
+      - nano
+  domain: mcp
+spec:
+  main:
+    - $ref: vcsmcpapi:RateLimit-jm90G:1.0
+    - $ref: vcsmcpapi:invoke-k9nfr:1.0
+  monitoring:
+    $ref: vcsmcpapi:telemetry-k9nfr:1.0

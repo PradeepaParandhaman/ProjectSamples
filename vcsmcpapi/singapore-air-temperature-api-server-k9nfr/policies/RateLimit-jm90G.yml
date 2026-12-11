@@ -1,0 +1,14 @@
+kind: RateLimit
+apiVersion: api.ibm.com/v1
+metadata:
+  name: RateLimit-jm90G
+  namespace: vcsmcpapi
+  version: '1.0'
+  tags: []
+  labels:
+    gatewayTypes:
+      - nano
+spec:
+  limits:
+    - plan: plan-limit
+  target: all
